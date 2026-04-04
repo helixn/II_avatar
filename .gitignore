@@ -1,0 +1,8 @@
+/app copy.py
+/app copy1.py
+/dialogs.db
+/dialogs1.db
+/vosk-model-ru-0.22
+.env
+*.wav
+*.zip
