@@ -64,7 +64,7 @@ requests==2.32.5
 rich==14.3.3
 scikit-learn==1.8.0
 scipy==1.17.0
-setuptools==70.2.0
+setuptools==78.1.1
 sgp4==2.25
 six==1.17.0
 skyfield==1.53
