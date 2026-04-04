@@ -6,4 +6,4 @@
 .env
 *.wav
 *.zip
-assessment.ipynb
+*.ipynb
