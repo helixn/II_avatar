@@ -46,7 +46,7 @@ optree==0.19.0
 packaging==25.0
 pandas==2.3.3
 parso==0.8.5
-pillow==12.1.1
+pillow==12.2.0
 platformdirs==4.5.1
 prompt_toolkit==3.0.52
 protobuf==7.34.0
